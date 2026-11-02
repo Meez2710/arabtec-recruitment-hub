@@ -1,0 +1,12 @@
+Shiftware Recruitment Hub
+Copyright (c) 2026 Moutaz Adly. All rights reserved.
+
+Licensed under the proprietary terms in LICENSE. This notice covers original
+material only; it makes no claim over third-party software or any
+employer-owned, customer-owned or otherwise independently owned content.
+
+Third-party components keep their own licenses and notices, including the
+vendored browser libraries under frontend/public/vendor/ (React, ReactDOM,
+Babel standalone, PDF.js, jsPDF and others) and the npm dependencies listed in
+backend/package.json. Retain their headers and license files when
+redistributing anything derived from this repository.
